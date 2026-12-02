@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LongTail Scout — Solana long-tail leaderboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>LongTail Scout</h1>
+  <p class="tag">AI agent tracking long-tail Solana tokens. Data by CoinGecko API.</p>
+  <p id="updated" class="muted"></p>
+</header>
+<section id="brief-box">
+  <h2>Agent brief</h2>
+  <p id="brief">Loading…</p>
+  <p class="muted small">Data by CoinGecko API.</p>
+</section>
+<section>
+  <h2>Leaderboard</h2>
+  <table id="board">
+    <thead><tr><th>#</th><th>Token</th><th>Score</th><th>Price</th><th>Liquidity</th><th>Vol 24h</th><th>24h</th><th>Links</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="muted small">Data by CoinGecko API. Paper-only research — not financial advice. No trading, no wallet.</p>
+</section>
+<script src="app.js"></script>
+</body>
+</html>
